@@ -11,7 +11,7 @@
 ## Current Work
 
 - 📊 **[MicroBenchmark](https://github.com/AISmithLab/MicroBenchmark-Releases)** — A desktop app that turns AI work you've already done in Claude Code and Codex into personal benchmarks, then blind-compares models and agents against it.
-- 🤝 **[Friends](https://github.com/charliespy/friendship-reminder)** (open source) — A small Mac menu bar app that reminds you to stay in touch with the people you care about, on a schedule you set.
+- 🤝 **[Friendship Reminder](https://github.com/charliespy/friendship-reminder)** (open source) — A small Mac menu bar app that reminds you to stay in touch with the people you care about, on a schedule you set.
 - 🖥️ **[Reminal](https://github.com/harshalgajjar/Reminal)** (open source) — Close the lid and walk away: every window, desktop and terminal on your machines, live in any browser. End-to-end encrypted, with no open ports, no client and no account.
 
 ## Past Work
