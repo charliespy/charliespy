@@ -2,7 +2,7 @@
 
  **UC San Diego** | **C3 AI** 
 
-[![Website](https://img.shields.io/badge/Website-charliespy.github.io-2f5d8a?style=flat&logo=googlechrome&logoColor=white)](https://charliespy.github.io)
+[![Website](https://img.shields.io/badge/Website-charliesun.io-2f5d8a?style=flat&logo=googlechrome&logoColor=white)](https://charliesun.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charlienus/)
 [![X](https://img.shields.io/badge/X-@charlie__nus-000000?style=flat&logo=x&logoColor=white)](https://x.com/charlie_nus)
  
